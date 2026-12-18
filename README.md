@@ -1,6 +1,6 @@
-# On-Policy Parameter-Update Directions Underlie Generalization in LLM Post-Training
+# OPSFT
 
-Official code for **OPSFT (On-Policy Direction-constrained Supervised Fine-Tuning)** — a method that constrains SFT parameter updates to the on-policy parameter-update direction identified by GRPO.
+Official code for our ICLR 2027 paper [On-Policy Parameter-Update Directions Underlie Generalization in LLM Post-Training](https://arxiv.org/abs/2609.36659) — a method that constrains SFT parameter updates to the on-policy parameter-update direction identified by GRPO.
 
 <p align="center">
   <img src="figs/introduction.png" alt="Overview of OPSFT" width="100%">
